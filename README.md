@@ -1,16 +1,27 @@
-## Hi there 👋
+# Kirill · Flutter Mobile Architect
 
-<!--
-**kirill-lukshevits/kirill-lukshevits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Previously maintained code under a private account.
+This profile consolidates my public-facing work going forward.
 
-Here are some ideas to get you started:
+7+ years building production-grade mobile applications —
+marketplaces, AI-powered tools, real-time logistics, and subscription products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+| Layer | Stack |
+|---|---|
+| **Mobile** | Flutter · Dart |
+| **Architecture** | Clean Architecture · SOLID · DDD |
+| **State** | BLoC · Riverpod |
+| **DI** | GetIt · Injectable |
+| **Networking** | Dio · Retrofit · WebSocket |
+| **AI** | OpenAI GPT-4o · Vision API · Firestore context memory |
+| **Payments** | Apple IAP · Google Billing · Stripe · MercadoPago · YooKassa |
+| **Backend** | Firebase · FastAPI · REST · GraphQL |
+| **CI/CD** | GitHub Actions · Fastlane · Codemagic |
+
+## Selected metrics from production
+
+- 50,000+ installs on Google Play
+- App ratings: 4.6 – 4.9 ★
+- Average delivery: prototype → store release in 2–3 months
